@@ -15,7 +15,7 @@ Operand1: <number>
 Operand2: <number>
 ---
 
-##  2. 클라이언트 → 서버 (Request Format)
+## 🔹 1. 클라이언트 → 서버 (Request Format)
 
 클라이언트는 사용자가 입력한 산술 연산 요청을 서버로 전송한다.
 
