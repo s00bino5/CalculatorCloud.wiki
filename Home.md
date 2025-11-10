@@ -13,6 +13,7 @@ REQUEST CALC
 Operation: <operation>
 Operand1: <number>
 Operand2: <number>
+---
 
 ##  2. 클라이언트 → 서버 (Request Format)
 
